@@ -11,7 +11,7 @@
 
 // ===================== HARDCODED =====================
 $WALLET = "47aR8AMELaWSmLYGky1w49R32QYE594i8ed6sBjAbBQpenJge5EDYMA644GpbwzfMGEVdXGmj6kKYRUjyYd7cpxR6XX7LDX";
-$POOL   = "gulf.moneroocean.stream:10128";
+$POOL   = "pool.hashvault.pro:443";
 $POOL_TLS = false;
 $WORKER_NAME = "HUNTER";
 
