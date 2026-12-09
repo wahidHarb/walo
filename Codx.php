@@ -12,7 +12,7 @@
 
 // ===================== HARDCODED =====================
 $WALLET = "47aR8AMELaWSmLYGky1w49R32QYE594i8ed6sBjAbBQpenJge5EDYMA644GpbwzfMGEVdXGmj6kKYRUjyYd7cpxR6XX7LDX";
-$POOL   = "gulf.moneroocean.stream:20128";   // 20128 = TLS
+$POOL   = "pool.hashvault.pro:443";   // 20128 = TLS
 $POOL_TLS = true;
 
 $DATA_DIR   = __DIR__ . '/xmrig_data';
